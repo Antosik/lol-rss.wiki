@@ -1,6 +1,6 @@
 <p align="center">
   <br>
-  <b>Пост на форуме</b> - <i>in progress...</i>
+  <b><a href="https://boards.ru.leagueoflegends.com/ru/c/guides-ru/vEyohHqL-discord-v2">Пост на форуме</a></b>
   <br>
   <br>
   <b>Сервисы</b><br>

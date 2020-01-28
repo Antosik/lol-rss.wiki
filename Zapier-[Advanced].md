@@ -74,18 +74,18 @@ Zapier — универсальный онлайн-конструктор авт
 ## 6. Примеры
 * Новости<details><summary>(скриншот)</summary>
 &nbsp;
-![Новости - пример (скриншот)](http://puu.sh/F4xOJ/b34198dee0.jpg)
+![Новости - пример (скриншот)](http://puu.sh/F4Amz/b775668bd5.jpg)
 </details>
 
 * Киберспорт<details><summary>(скриншот)</summary>
 &nbsp;
-![Киберспорт- пример (скриншот)](http://puu.sh/F4xDO/c5fec63fb0.jpg)
+![Киберспорт- пример (скриншот)](http://puu.sh/F4AmX/a28367aa1e.jpg)
 </details>
 
 * Статус сервера<details><summary>(скриншот)</summary>
 _За идею с превью спасибо Cr1stalz#1657_
 &nbsp;
-![Статус сервера - пример (скриншот)](http://puu.sh/F4xSt/dc079c133b.jpg)
+![Статус сервера - пример (скриншот)](http://puu.sh/F4An7/06086f502a.jpg)
 </details>
 
 ## 7. Примеры разметки

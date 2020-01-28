@@ -3,7 +3,11 @@
   <b>Пост на форуме</b> - <i>in progress...</i>
   <br>
   <br>
+  <b>Сервисы</b><br>
+[[Новости|Источники#Новости-и-обновления-Лиги]] | [[Статус сервера|Источники#Статус-сервера]] | [[Киберспорт|Источники#Новости-и-статьи-о-киберспорте]] | [[Скидки|Источники#Распродажи-чемпионов-и-образов]]
+  <br>
+  <br>
   <b>Интеграции</b><br>
-  [[Zapier|Zapier]] | <a href="https://github.com/Antosik/lol-rss/wiki/Zapier-%5BAdvanced%5D">Zapier [Advanced]</a>
+  Zapier: [[Lite|Zapier]] | <a href="https://github.com/Antosik/lol-rss/wiki/Zapier-%5BAdvanced%5D">Advanced</a>
   <br>
 </p>

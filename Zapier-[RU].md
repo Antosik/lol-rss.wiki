@@ -13,7 +13,7 @@ Zapier — универсальный онлайн-конструктор авт
 ## 1. Начало работы
 Для начала, вам потребуется зарегистрироваться в [Zapier](https://zapier.com).  
 После того, как вы войдете в аккаунт, нажмите `Make a Zap` (или на [ссылку](https://zapier.com/app/editor/)) <details><summary>Скриншот</summary>
-  ![Начало работы (скриншот)](http://puu.sh/F3WbZ/5169d9c3ed.png)
+  ![Начало работы (скриншот)](http://puu.sh/FVCcH/47395ec6a9.png)
 </details>
 
 ## 2. Создание триггера
@@ -23,12 +23,17 @@ Zapier — универсальный онлайн-конструктор авт
   ![Trigger - RSS (скриншот)](http://puu.sh/F3WcL/7a1d340aaa.png)
 </details>
 
-- В качестве `Feed RSS` используйте ссылку нужного вам [[источника|Источники]]. Вставьте эту ссылку и нажмите `Continue`. <details><summary>Скриншот</summary>
+- В качестве `Feed RSS` используйте ссылку нужной вам RSS.    
+Как получить ссылку читайте в спец. разделах - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends-%5BRU%5D), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant-%5BRU%5D), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra-%5BRU%5D).  
+Вставьте эту ссылку и нажмите `Continue`. <details><summary>Скриншот</summary>
   Пример с новостями
-  ![Trigger - Ссылка на RSS (скриншот)](http://puu.sh/F3WfY/51b0664183.png)
+  ![Trigger - Ссылка на RSS (скриншот)](http://puu.sh/FVCeD/1829b0e8b0.png)
 </details>
 
-- Теперь вы можете проверить, что получение данных работает, нажав `Test & Review` или просто продолжить, нажав `Test & Continue`
+- Теперь вы можете проверить, что получение данных работает, нажав `Test & Review` или просто продолжить, нажав `Test & Continue`.
+
+Примечание: 
+Если вы хотите настроить интеграцию со статусом сервера нужно, чтобы в RSS была хотя бы одна запись!
 
 ## 3. Создание действия
 В качестве примера для Действия мы используем Discord, но ничто не мешает вам использовать Telegram или любой другой сервис
@@ -70,10 +75,6 @@ Zapier — универсальный онлайн-конструктор авт
 ![Статус сервера (скриншот)](http://puu.sh/F3WTl/cedc54828b.png)
 </details>
 
-* Скидки<details><summary>(скриншоты)</summary>
-&nbsp;
-![Скидки - чемпионы (скриншот)](http://puu.sh/F4Ars/1182303497.png)
-![Скидки - образы (скриншот)](http://puu.sh/F4ArK/c52c631fec.png)
 </details>
 
 
@@ -85,12 +86,6 @@ Zapier — универсальный онлайн-конструктор авт
 
 Автор - {{raw__author__name}}
 Ссылка на новость - {{link}}
-```
-* Скидки
-```
-**{{title}}**
-
-{{raw__content}}
 ```
 * Статус сервера
 ```

@@ -2,7 +2,7 @@ Zapier is a universal online automation designer. Each Zap necessarily consists 
 
 ## Table of contents
 1. [Getting started](#1-Getting-started)
-2. [Trigger creation](#2-Trigger-creation)
+2. [Trigger creation](#2-Create-a-trigger)
 3. [Action creation](#3-Action-creation)
 4. [Final step](#4-Final-step)
 5. [Examples](#5-Examples)

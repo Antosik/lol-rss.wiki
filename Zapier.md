@@ -48,7 +48,7 @@ To add data to messages, use select with fields which available after you click 
   ![Action - Message (screenshot)](http://puu.sh/FVGy1/7917fe2898.png)
 </details>
 
-- For the test that messages come to our server - click`Retest & Review`.   
+- To test that messages come to our server - click`Retest & Review`.   
 If everything goes well, click `Retest & Review`, and then `Done editing`
 
 ## 4. Final step

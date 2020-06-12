@@ -105,7 +105,7 @@ _За идею с превью спасибо Cr1stalz#1657_
         "url": "{{link_enclosure}}"
       },
       "author": {
-        "name": "{{raw__author[]name}}"
+        "name": "{{raw__author__name}}"
       }
     }
   ]

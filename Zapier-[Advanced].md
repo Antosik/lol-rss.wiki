@@ -27,10 +27,10 @@ In all of our Zaps, the trigger will be RSS:
 </details>
 
 - As `Feed RSS` use your RSS link.  
-How to get the link read in the spec. sections - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra).  
+How to get the link read in the spec. sections - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra) or [Wild Rift](https://github.com/Antosik/lol-rss/wiki/Wild-Rift).    
 Paste this link and click `Continue`. <details><summary>Screenshot</summary>
   Example with the League of Legends news
-  ![Trigger - Feed URL (screenshot)](http://puu.sh/FVGmA/77f9425672.png)
+  ![Trigger - Feed URL (screenshot)](https://user-images.githubusercontent.com/4852791/100540489-b0347d80-324e-11eb-887a-f3ff17d81d3e.png)
 </details>
 
 - Now you can verify that data acquisition is working by clicking `Test & Review`, or simply continue by clicking `Test & Continue`.

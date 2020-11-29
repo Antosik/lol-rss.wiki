@@ -36,7 +36,7 @@ For example, for the `en-US` locale - https://antosik-lol-rss.s3.eu-central-1.am
 <details>
 <summary>Example</summary>
 
-![Example - Valorant News](http://puu.sh/FVA6X/755a2a7d17.jpg)
+![Example - Valorant News](https://user-images.githubusercontent.com/4852791/100539319-b32b7000-3246-11eb-9187-af9f3a8d5d8f.png)
 </details>
 
 

@@ -3,9 +3,9 @@
 This source contains news and server status information for Valorant.
 
 For each locale, 7 RSS files are generated - one for news (`news`) and 6 for server statuses (`status`).
-We will describe in more detail how the link is formed below.
 
-In total we support 17 locales:
+In total we support 18 locales:
+- العربية (`ar-AE`)
 - Deutsch (`de-DE`)
 - English (EUW) (`en-GB`) - only for news
 - English (NA) (`en-US`)
@@ -29,9 +29,9 @@ Contains Valorant News and Updates from official website
 
 An RSS link is formed as 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/{locale}/news.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/news.xml
 ```  
-For example, for the `en-US` locale - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/en-US/news.xml
+For example, for the `en-US` locale - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/en-US/news.xml
 
 <details>
 <summary>Example</summary>
@@ -53,10 +53,10 @@ There are several servers in Valorant:
 
 And the RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/{region}.status.xml
 ```  
 
-For example, for the `en-US` locale and server in Latin America - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/en-US/latam.status.xml
+For example, for the `en-US` locale and server in Latin America - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/en-US/latam.status.xml
 
 **Important!**
 If there is no translation for the desired locale, English (`en-US`) is taken by default.

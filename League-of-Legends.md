@@ -21,7 +21,7 @@ An RSS link is formed as
 ```txt
 https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/{region}/{type}.{locale}.xml
 ```
-Instead of `region`, you substitute your region, and instead of `type` - `news` or `status`  
+Instead of `region`, you substitute your region, instead of `locale` - desired locale and instead of `type` - `news` or `status`  
 For example, for an `NA` server with locale `en-US`:
 - Server news - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/news.en-US.xml
 - Server status - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/status.en-US.xml

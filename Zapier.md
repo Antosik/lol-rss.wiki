@@ -11,21 +11,21 @@ Zapier is a universal online automation designer. Each Zap necessarily consists 
 ## 1. Getting started
 To get started, you will need to register on [Zapier](https://zapier.com).  
 After you log in, click `Make a Zap` or use [link](https://zapier.com/app/editor/) <details><summary>Screenshot</summary>
-  ![Getting started (screenshot)](http://puu.sh/FVCcH/47395ec6a9.png)
+  ![Getting started (screenshot)](https://user-images.githubusercontent.com/4852791/100540403-461bd880-324e-11eb-9103-ad97a9f02dca.png)
 </details>
 
 ## 2. Create a trigger
 In all of our Zaps, the trigger will be RSS:
 - In the `Build-in Apps` section, select `RSS`.
 - Then select `New Item in Feed` and click `Save + Continue`<details><summary>Screenshot</summary>
-  ![Trigger - RSS (screenshot)](http://puu.sh/F3WcL/7a1d340aaa.png)
+  ![Trigger - RSS (screenshot)](https://user-images.githubusercontent.com/4852791/100540502-bdea0300-324e-11eb-86f7-f77d9c9c235c.png)
 </details>
 
 - As `Feed RSS` use your RSS link.  
-How to get the link read in the spec. sections - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra).  
+How to get the link read in the spec. sections - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra) or [Wild Rift](https://github.com/Antosik/lol-rss/wiki/Wild-Rift).  
 Paste this link and click `Continue`. <details><summary>Screenshot</summary>
   Example with the League of Legends news
-  ![Trigger - Feed URL (screenshot)](http://puu.sh/FVGmA/77f9425672.png)
+  ![Trigger - Feed URL (screenshot)](https://user-images.githubusercontent.com/4852791/100540489-b0347d80-324e-11eb-887a-f3ff17d81d3e.png)
 </details>
 
 - Now you can verify that data acquisition is working by clicking `Test & Review`, or simply continue by clicking `Test & Continue`.
@@ -36,7 +36,7 @@ If you want to configure integration with server status, you must have at least 
 ## 3. Action creation
 As an example for an Action, we use Discord, but nothing prevents you from using Telegram or any other service  
 - In the `Choose App` section, select Discord, and as the action - `Send Channel Message`<details><summary>Screenshot</summary>
-  ![Action - Choose Discord (screenshot)](http://puu.sh/F3Wkl/8dceb9c3c3.png)
+  ![Action - Choose Discord (screenshot)](https://user-images.githubusercontent.com/4852791/100540526-d65a1d80-324e-11eb-9c35-ba17f3503b96.png)
 </details>
 
 - Then you need to add the Zapier bot to the server you need - `Add account`. Be careful! - **clear ALL! checkboxes except** `Manage webhooks`. After it click `Continue`. <details><summary>Screenshot</summary>
@@ -45,7 +45,7 @@ As an example for an Action, we use Discord, but nothing prevents you from using
 
 - We added a bot, now we need to send messages. Select the Discord channel (`Channel`), where you want to send messages, and also change the name of the bot (`Bot Name`) to something really cool. You can also add an avatar for the bot.  
 To add data to messages, use select with fields which available after you click on the `Message Text` field.<details><summary>Screenshot</summary>
-  ![Action - Message (screenshot)](http://puu.sh/FVGy1/7917fe2898.png)
+  ![Action - Message (screenshot)](https://user-images.githubusercontent.com/4852791/100540536-e7a32a00-324e-11eb-8a7f-cf60561d15b0.png)
 </details>
 
 - To test that messages come to our server - click`Retest & Review`.   

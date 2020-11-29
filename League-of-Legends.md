@@ -33,7 +33,7 @@ League of Legends news and updates
 <details>
 <summary>Records Example</summary>
 
-![Records Example - League of Legends News](http://puu.sh/FVze3/1168ef204b.jpg)
+![Records Example - League of Legends News](https://user-images.githubusercontent.com/4852791/100539174-a5291f80-3245-11eb-8c1b-cad23a5285b2.png)
 </details>
 
 
@@ -43,7 +43,7 @@ Be the first to know about maintenance and server issues
 <details>
 <summary>Records Example</summary>
 
-![Records Example - Server Status of League of Legends](http://puu.sh/FVzbl/e3bcc65df5.png)
+![Records Example - Server Status of League of Legends](https://user-images.githubusercontent.com/4852791/100539217-fafdc780-3245-11eb-95b6-3225599424fc.png)
 </details>
 
 ### PBE
@@ -62,5 +62,5 @@ ESports News from https://ru.lolesports.com/
 <details>
 <summary>Records Example</summary>
 
-![Records Example - ESports News on RU-server](http://puu.sh/FVyWF/3c30d8dd92.jpg)
+![Records Example - ESports News on RU-server](https://user-images.githubusercontent.com/4852791/100539253-4e701580-3246-11eb-9573-84c2bda5dd43.png)
 </details>

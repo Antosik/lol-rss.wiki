@@ -5,7 +5,8 @@
 Для каждой локали (языка) генерируются 7 RSS-файлов - один для новостей (`news`) и 6 для статусов серверов (`status`).  
 Подробнее о том, как формируется ссылка мы опишем ниже.  
 
-Всего мы поддерживаем 17 локалей:
+Всего мы поддерживаем 18 локалей:
+- العربية (`ar-AE`)
 - Deutsch (`de-DE`)
 - English (EUW) (`en-GB`) - только для новостей
 - English (NA) (`en-US`)
@@ -29,14 +30,14 @@
 
 Ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/{locale}/news.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/news.xml
 ```  
-Например для RU-языка - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/ru-RU/news.xml
+Например для RU-языка - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/ru-RU/news.xml
 
 <details>
 <summary>Пример записей</summary>
 
-![Пример записи - Новости Valorant](http://puu.sh/FVzET/801d65859e.jpg)
+![Пример записи - Новости Valorant](https://user-images.githubusercontent.com/4852791/100540180-bb86a980-324c-11eb-93a6-72510a36e853.png)
 </details>
 
 
@@ -53,13 +54,13 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/{locale}/news.xml
 
 И ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/{region}.status.xml
 ```  
 
-Например для RU-языка и cервера в Латинской Америке - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/valorant/ru-RU/latam.status.xml
+Например для RU-языка и cервера в Латинской Америке - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/ru-RU/latam.status.xml
 
 **Важно!**  
-Если перевод на нужный язык отстутствует - по умолчанию берется Английский (en-US).
+Если перевод записи на нужный язык отстутствует - по умолчанию берется Английский (en-US).
 
 <details>
 <summary>Пример для сервера Латинской Америки</summary>

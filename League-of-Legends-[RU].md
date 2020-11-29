@@ -3,27 +3,28 @@
 Данный источник содержит информацию о новостях и статусе сервера для League of Legends.  
 
 Для каждого сервера генерируются пара RSS-файлов (`news` - с новостями и `status` - статус сервера)  
-Всего мы поддерживаем 13 регионов:
-- Бразилия (`br`)
-- Северная & Восточная Европа (`eune`)
-- Западная Европа (`euw`)
-- Япония (`jp`)
-- Республика Корея (`kr`)
-- Северная Латинская Америка (`lan`)
-- Южная Латинская Америка (`las`)
-- Северная Америка (`na`)
-- Океания (`oce`)
-- Россия (`ru`)
+Всего мы поддерживаем 12 регионов и 20 локализаций:
+- Бразилия (`br` - `pt-BR`)
+- Северная & Восточная Европа (`eune` - `cs-CZ`, `el-GR`, `en-PL`, `hu-HU`, `pl-PL` и `ro-RO`)
+- Западная Европа (`euw` - `de-DE`, `en-GB`, `es-ES`, `fr-FR` и `it-IT`)
+- Япония (`jp` - `ja-JP`)
+- Республика Корея (`kr` - `ko-KR`)
+- Северная Латинская Америка (`lan` - `es-MX`)
+- Южная Латинская Америка (`las` - `es-AR`)
+- Северная Америка (`na` - `en-US`)
+- Океания (`oce` - `en-AU`)
+- Россия (`ru` - `ru-RU`)
 - Турция (`tr`)
+- PBE (только статус сервера - [см. ниже](#PBE))
 
 Ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{file}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{type}.{locale}.xml
 ```
-Вместо `region` вы подставляете свой регион, а вместо `file` - `news` или `status`  
+Вместо `region` вы подставляете свой регион, вместо `locale` - нужную локаль, а вместо `type` - `news` или `status`  
 Например для RU-сервера:
-- Новости сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/ru/news.xml
-- Статус сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/ru/status.xml
+- Новости сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/news.ru-RU.xml
+- Статус сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/status.ru-RU.xml
 
 
 ## Новости и обновления Лиги
@@ -32,7 +33,7 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{file}.xml
 <details>
 <summary>Пример записей</summary>
 
-![Пример записи - Новости League of Legends](http://puu.sh/FVyH8/a85d3cf133.PNG)
+![Пример записи - Новости League of Legends](https://user-images.githubusercontent.com/4852791/100540066-f76d3f00-324b-11eb-9871-a2e499e9b272.png)
 </details>
 
 
@@ -42,17 +43,25 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{file}.xml
 <details>
 <summary>Пример записей</summary>
 
-![Пример записи - Статус сервера League of Legends](http://puu.sh/FVyRd/45fc7b2e68.png)
+![Пример записи - Статус сервера League of Legends](https://user-images.githubusercontent.com/4852791/100540088-25eb1a00-324c-11eb-96af-50712a7eafa7.png)
 </details>
 
+### PBE
+Для PBE сервера доступен только статус сервера.  
+Поддерживаемые локализации: `cs-CZ`, `de-DE`, `el-GR`, `en-US`, `es-ES`, `es-MX`, `fr-FR`, `hu-HU`, `it-IT`, `ja-JP`, `ko-KR`, `pl-PL`, `pt-BR`, `ro-RO`, `ru-RU`, `tr-TR`.  
+
+Ссылка на RSS формируется как
+```txt
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/pbe/status.{locale}.xml
+```
 
 ## Новости киберспорта (только для RU-сервера)
 Новости киберспорта с https://ru.lolesports.com/
 
-- Ссылка на RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/ru/esports.xml
+- Ссылка на RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/esports.ru-RU.xml
 
 <details>
 <summary>Пример записей</summary>
 
-![Пример записи - Новости киберспорта](http://puu.sh/FVyWF/3c30d8dd92.jpg)
+![Пример записи - Новости киберспорта](https://user-images.githubusercontent.com/4852791/100539253-4e701580-3246-11eb-9573-84c2bda5dd43.png)
 </details>

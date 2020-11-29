@@ -24,10 +24,10 @@ Zapier — универсальный онлайн-конструктор авт
 </details>
 
 - В качестве `Feed RSS` используйте ссылку нужной вам RSS.    
-Как получить ссылку читайте в спец. разделах - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends-%5BRU%5D), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant-%5BRU%5D), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra-%5BRU%5D).  
+Как получить ссылку читайте в спец. разделах - [LoL](https://github.com/Antosik/lol-rss/wiki/League-of-Legends-%5BRU%5D), [Valorant](https://github.com/Antosik/lol-rss/wiki/Valorant-%5BRU%5D), [LoR](https://github.com/Antosik/lol-rss/wiki/Legends-of-Runeterra-%5BRU%5D) или [Wild Rift](https://github.com/Antosik/lol-rss/wiki/Wild-Rift-%5BRU%5D).  
 Вставьте эту ссылку и нажмите `Continue`. <details><summary>Скриншот</summary>
   Пример с новостями
-  ![Trigger - Ссылка на RSS (скриншот)](http://puu.sh/FVCeD/1829b0e8b0.png)
+  ![Trigger - Ссылка на RSS (скриншот)](https://user-images.githubusercontent.com/4852791/100540586-36e95a80-324f-11eb-90bd-d01273262e5f.png)
 </details>
 
 - Теперь вы можете проверить, что получение данных работает, нажав `Test & Review` или просто продолжить, нажав `Test & Continue`.

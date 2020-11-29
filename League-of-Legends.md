@@ -3,27 +3,28 @@
 This source contains information about news and server status for League of Legends.  
 
 A pair of RSS files are generated for each server (`news` - with news and `status` - server-status)  
-In total, we support 13 regions:
-- Brazil (`br`)
-- EU Nordic & East (`eune`)
-- EU West (`euw`)
-- Japan (`jp`)
-- Korea (`kr`)
-- Latin America North (`lan`)
-- Latin America South (`las`)
-- North America (`na`)
-- Oceania (`oce`)
-- Russia (`ru`)
-- Turkey (`tr`)
+In total, we support 12 regions and 20 locales:
+- Brazil (`br` - `pt-BR`)
+- EU Nordic & East (`eune` - `cs-CZ`, `el-GR`, `en-PL`, `hu-HU`, `pl-PL` and `ro-RO`)
+- EU West (`euw` - `de-DE`, `en-GB`, `es-ES`, `fr-FR` and `it-IT`)
+- Japan (`jp` - `ja-JP`)
+- Korea (`kr` - `ko-KR`)
+- Latin America North (`lan` - `es-MX`)
+- Latin America South (`las` - `es-AR`)
+- North America (`na` - `en-US`)
+- Oceania (`oce` - `en-AU`)
+- Russia (`ru` - `ru-RU`)
+- Turkey (`tr` - `tr-TR`)
+- PBE (server status only - [see below](#PBE))
 
 An RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{file}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/{region}/{type}.{locale}.xml
 ```
-Instead of `region`, you substitute your region, and instead of `file` - `news` or `status`  
-For example, for an NA server:
-- Server news - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/na/news.xml
-- Server status - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/na/status.xml
+Instead of `region`, you substitute your region, and instead of `type` - `news` or `status`  
+For example, for an `NA` server with locale `en-US`:
+- Server news - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/news.en-US.xml
+- Server status - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/status.en-US.xml
 
 
 ## News and Updates  
@@ -45,11 +46,18 @@ Be the first to know about maintenance and server issues
 ![Records Example - Server Status of League of Legends](http://puu.sh/FVzbl/e3bcc65df5.png)
 </details>
 
+### PBE
+For the PBE server, only server status is available.   
+Supported locales: `cs-CZ`, `de-DE`, `el-GR`, `en-US`, `es-ES`, `es-MX`, `fr-FR`, `hu-HU`, `it-IT`, `ja-JP`, `ko-KR`, `pl-PL`, `pt-BR`, `ro-RO`, `ru-RU`, `tr-TR`.  
+RSS link formed as
+```txt
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/pbe/status.{locale}.xml
+```
 
 ## ESports News (specific for RU-server)
 ESports News from https://ru.lolesports.com/
 
-- Link to RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/ru/esports.xml
+- Link to RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/esports.ru-RU.xml
 
 <details>
 <summary>Records Example</summary>

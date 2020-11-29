@@ -2,8 +2,7 @@
 
 This source contains information about news and server status for Legends of Runeterra.
 
-For each locale (language), 4 RSS files are generated - for server statuses (`status`).
-We will describe in more detail how the link is formed below.
+For each locale, 4 RSS files are generated with servers' statuses (`status`).
 
 In total, we support 13 locales:
 - Deutsch (`de-DE`)
@@ -18,6 +17,7 @@ In total, we support 13 locales:
 - Português (`pt-BR`)
 - Русский (`ru-RU`)
 - Türkçe (`tr-TR`)
+- Tiếng việt (`vi-VN`)
 - 繁體中文 (`zh-TW`)
 
 
@@ -32,10 +32,10 @@ There are several servers in Legends of Runeterra:
 
 And the RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lor/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/{locale}/{region}.status.xml
 ```  
 
-For example, for the `en-US` locale and server in the Americas - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lor/en-US/americas.status.xml
+For example, for the `en-US` locale and server in the Americas - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/en-US/americas.status.xml
 
 **Important!**
 If there is no translation for the desired locale, English (`en-US`) is taken by default.

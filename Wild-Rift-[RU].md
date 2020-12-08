@@ -6,23 +6,23 @@
 Подробнее о том, как формируется ссылка мы опишем ниже.  
 
 Всего мы поддерживаем 20 локалей:
-- العربية (`ar-AE`)
+- العربية (`ar-AE`) - не поддерживается статус сервера
 - Deutsch (`de-DE`)
 - English (EUW) (`en-GB`)
-- English (SG) (`en-SG`)
-- English (NA) (`en-US`) - поддерживается статус сервера
+- English (SG) (`en-SG`) - не поддерживается статус сервера
+- English (NA) (`en-US`)
 - Español (EUW) (`es-ES`)
 - Español (LATAM) (`es-MX`)
 - Français (`fr-FR`)
-- Indonesian (`id-ID`) - поддерживается статус сервера
+- Indonesian (`id-ID`)
 - Italiano (`it-IT`)
-- 日本語 (`ja-JP`) - поддерживается статус сервера
-- 한국어 (`ko-KR`) - поддерживается статус сервера
-- Malaysian(`ms-MY`) - поддерживается статус сервера
+- 日本語 (`ja-JP`)
+- 한국어 (`ko-KR`)
+- Malaysian(`ms-MY`)
 - Polski (`pl-PL`)
-- Português (`pt-BR`)
+- Português (`pt-BR`) - не поддерживается статус сервера
 - Русский (`ru-RU`)
-- ภาษาไทย (`th-TH`) - поддерживается статус сервера
+- ภาษาไทย (`th-TH`)
 - Türkçe (`tr-TR`)
 - Tiếng việt (`vi-VN`)
 - 繁體中文 (`zh-TW`)
@@ -47,17 +47,12 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/wildrift/{locale}/news.
 Первыми узнаем о техническом обслуживании и проблемах с сервером  
 
 На текущий момент у Wild Rift'a несколько серверов:
-- JP (`jp`)
-- KR (`kr`)
-- SEA (`sea`)
-
-И лишь несколько поддерживаемых локализаций:
-- English (`en-US`)
-- Indonesian (`id-ID`)
-- 日本語 (`ja-JP`)
-- 한국어 (`ko-KR`)
-- Malaysian(`ms-MY`)
-- ภาษาไทย (`th-TH`)
+- Europe (`eu`)
+- Japan (`jp`)
+- Korea (`kr`)
+- Middle East (`me`)
+- Russia (`ru`)
+- Southeast Asia & Oceania (`seaoce`)
 
 Cсылка на RSS формируется как 
 ```txt

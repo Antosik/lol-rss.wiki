@@ -31,9 +31,9 @@ Contains Valorant News and Updates from official website
 
 An RSS link is formed as 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/wildrift/{locale}/news.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/wildrift/{locale}/news.xml
 ```  
-For example, for the `en-US` locale - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/wildrift/en-US/news.xml
+For example, for the `en-US` locale - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/wildrift/en-US/news.xml
 
 <details>
 <summary>Example</summary>
@@ -56,10 +56,10 @@ Currently, there are several servers in WildRift:
 
 And the RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/wildrift/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/wildrift/{locale}/{region}.status.xml
 ```  
 
-For example, for the `en-US` locale and SEA server - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/wildrift/en-US/sea.status.xml
+For example, for the `en-US` locale and SEA server - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/wildrift/en-US/sea.status.xml
 
 **Important!**
 If there is no translation of the message for the desired locale, English (`en-US`) is taken by default.

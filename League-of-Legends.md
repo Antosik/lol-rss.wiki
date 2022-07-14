@@ -19,7 +19,7 @@ In total, we support 12 regions and 20 locales:
 
 An RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/{region}/{type}.{locale}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/{region}/{type}.{locale}.xml
 ```
 Instead of `region`, you substitute your region, instead of `locale` - desired locale and instead of `type` - `news` or `status`  
 For example, for an `NA` server with locale `en-US`:

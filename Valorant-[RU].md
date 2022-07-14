@@ -30,9 +30,9 @@
 
 Ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/news.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/valorant/{locale}/news.xml
 ```  
-Например для RU-языка - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/ru-RU/news.xml
+Например для RU-языка - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/valorant/ru-RU/news.xml
 
 <details>
 <summary>Пример записей</summary>
@@ -54,10 +54,10 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/news.
 
 И ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/valorant/{locale}/{region}.status.xml
 ```  
 
-Например для RU-языка и cервера в Латинской Америке - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/valorant/ru-RU/latam.status.xml
+Например для RU-языка и cервера в Латинской Америке - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/valorant/ru-RU/latam.status.xml
 
 **Важно!**  
 Если перевод записи на нужный язык отстутствует - по умолчанию берется Английский (en-US).

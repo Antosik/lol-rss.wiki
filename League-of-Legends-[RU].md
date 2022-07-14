@@ -19,12 +19,12 @@
 
 Ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{type}.{locale}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/{region}/{type}.{locale}.xml
 ```
 Вместо `region` вы подставляете свой регион, вместо `locale` - нужную локаль, а вместо `type` - `news` или `status`  
 Например для RU-сервера:
-- Новости сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/news.ru-RU.xml
-- Статус сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/status.ru-RU.xml
+- Новости сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/ru/news.ru-RU.xml
+- Статус сервера - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/ru/status.ru-RU.xml
 
 
 ## Новости и обновления Лиги
@@ -52,13 +52,13 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/lol/{region}/{type}.{local
 
 Ссылка на RSS формируется как
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/pbe/status.{locale}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/pbe/status.{locale}.xml
 ```
 
 ## Новости киберспорта (только для RU-сервера)
 Новости киберспорта с https://ru.lolesports.com/
 
-- Ссылка на RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/esports.ru-RU.xml
+- Ссылка на RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/ru/esports.ru-RU.xml
 
 <details>
 <summary>Пример записей</summary>

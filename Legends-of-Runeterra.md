@@ -32,10 +32,10 @@ There are several servers in Legends of Runeterra:
 
 And the RSS link is formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lor/{locale}/{region}.status.xml
 ```  
 
-For example, for the `en-US` locale and server in the Americas - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/en-US/americas.status.xml
+For example, for the `en-US` locale and server in the Americas - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lor/en-US/americas.status.xml
 
 **Important!**
 If there is no translation for the desired locale, English (`en-US`) is taken by default.

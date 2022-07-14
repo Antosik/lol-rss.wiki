@@ -23,8 +23,8 @@ https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/{region}/{type}.{lo
 ```
 Instead of `region`, you substitute your region, instead of `locale` - desired locale and instead of `type` - `news` or `status`  
 For example, for an `NA` server with locale `en-US`:
-- Server news - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/news.en-US.xml
-- Server status - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/na/status.en-US.xml
+- Server news - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/na/news.en-US.xml
+- Server status - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/na/status.en-US.xml
 
 
 ## News and Updates  
@@ -51,13 +51,13 @@ For the PBE server, only server status is available.
 Supported locales: `cs-CZ`, `de-DE`, `el-GR`, `en-US`, `es-ES`, `es-MX`, `fr-FR`, `hu-HU`, `it-IT`, `ja-JP`, `ko-KR`, `pl-PL`, `pt-BR`, `ro-RO`, `ru-RU`, `tr-TR`.  
 RSS link formed as
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/pbe/status.{locale}.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/pbe/status.{locale}.xml
 ```
 
 ## ESports News (specific for RU-server)
 ESports News from https://ru.lolesports.com/
 
-- Link to RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lol/ru/esports.ru-RU.xml
+- Link to RSS - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lol/ru/esports.ru-RU.xml
 
 <details>
 <summary>Records Example</summary>

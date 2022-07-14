@@ -32,10 +32,10 @@
 
 И ссылка на RSS формируется как 
 ```txt
-https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/{locale}/{region}.status.xml
+https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lor/{locale}/{region}.status.xml
 ```  
 
-Например для RU-языка и cервера в Европе - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v3/lor/ru-RU/europe.status.xml
+Например для RU-языка и cервера в Европе - https://antosik-lol-rss.s3.eu-central-1.amazonaws.com/v4/lor/ru-RU/europe.status.xml
 
 **Важно!**  
 Если перевода записи на нужный язык нет - по умолчанию берется Английский (en-US).
